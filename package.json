@@ -8,7 +8,6 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "body-parser": "^2.2.0",
     "dotenv": "^17.2.1",
@@ -17,5 +16,15 @@
     "express-ejs-layouts": "^2.5.1",
     "method-override": "^3.0.0",
     "mysql2": "^3.14.3"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dababah/UCP1-PAW-20230240056.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dababah/UCP1-PAW-20230240056/issues"
+  },
+  "homepage": "https://github.com/Dababah/UCP1-PAW-20230240056#readme",
+  "description": ""
 }
